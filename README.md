@@ -2,7 +2,7 @@
 
 A modern password generator built with React, TypeScript, and Tailwind CSS. It generates secure random passwords using the Web Crypto API and allows users to customize password length and character types.
 
-![Password Generator](./assets/image.png)
+![Password Generator](./src/assets/image.png)
 
 ## Features
 
